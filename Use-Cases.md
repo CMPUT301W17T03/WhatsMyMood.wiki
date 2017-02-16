@@ -43,7 +43,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>Available to the user if they are on their own page or browsing their timeline</td>
+	<td>- Available to the user if they are on their own page or browsing their timeline</td>
 </tr>
 </table>
 <br>
@@ -90,7 +90,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and see one of their own moods</td>
+	<td>- Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and see one of their own moods</td>
 </tr>
 </table>
 <br>
@@ -135,7 +135,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>Message is too long <br>- System prompts user to shorten the message</td>
+	<td>1. Message is too long <br>- System prompts user to shorten the message</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -182,7 +182,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>Storage for the photo exceeds 65536 bytes</td>
+	<td>1. Storage for the photo exceeds 65536 bytes</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>Available to user when they add or edit a mood <br>Has presets of social situations that the users can select from for uniformity.</td>
+	<td>- Available to user when they add or edit a mood <br>- Has presets of social situations that the users can select from for uniformity.</td>
 </tr>
 </table>
 <br>
@@ -282,7 +282,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>Available to the user when they open the app <br>Can only be created if the user has connectivity</td>
+	<td>- Available to the user when they open the app <br>- Can only be created if the user has connectivity</td>
 </tr>
 </table>
 <br>
@@ -329,7 +329,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>Available to the user when they open the app</td>
+	<td>- Available to the user when they open the app</td>
 </tr>
 </table>
 <br>
@@ -342,31 +342,31 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>DisplayMoodHistory</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>View basic outline of user's own mood history</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Select to see mood history</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>Existing moods in the user's mood history will be viewed with minimal detail</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User selects to see their mood history <br>2. System displays user mood history in reverse chronological order</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -374,11 +374,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. There is no mood in the user's mood history</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- User should be able to scroll to load more of their mood history</td>
 </tr>
 </table>
 <br>
@@ -389,6 +389,55 @@
 </tr>
 <tr>
 	<td>Name</td>
+	<td>FilterMoodHistory</td>
+</tr>
+<tr>
+	<td>Participating Actors</td>
+	<td>User</td>
+</tr>
+<tr>
+	<td>Goals</td>
+	<td>View a mood history that has been passed through one or more filters</td>
+</tr>
+<tr>
+	<td>Triggers</td>
+	<td>Request to filter mood history</td>
+</tr>
+<tr>
+	<td>Pre-Condition</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User is already viewing their mood history unfiltered</td>
+</tr>
+<tr>
+	<td>Post-Condition</td>
+	<td>A filtered mood history will be displayed to the user</td>
+</tr>
+<tr>
+	<td>Basic Flow</td>
+	<td>1. User selects to filter their account's mood history <br>2. System offers to filter mood based on if they occurred in the most recent week, moods that match a particular mood, or based on matching a word in the "reason for mood" message <br>3. User selects one of these filter options and enters the needed information for the filter <br>4. System displays filtered results</td>
+</tr>
+<tr>
+	<td>Alternate Flows</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Exceptions</td>
+	<td>1. There are no moods in the user's mood history</td>
+</tr>
+<tr>
+	<td>Qualities</td>
+	<td>- User can scroll to load more of their filtered mood history <br>- Filters should be more accurate</td>
+</tr>
+</table>
+<br>
+
+## **Mood Following and Sharing**
+<table>
+<tr>
+	<td>Number</td>
+	<td>10</td>
+</tr>
+<tr>
+	<td>Name</td>
 	<td></td>
 </tr>
 <tr>
@@ -430,533 +479,424 @@
 </table>
 <br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>11</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>12</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>13</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>14</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>15</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>16</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>17</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>18</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>19</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
