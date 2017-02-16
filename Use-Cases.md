@@ -438,31 +438,31 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>RequestFollow</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User, Another User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>User has their friend's moods appear on their mood feed</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Select to search for a user</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User has a username they would like to follow</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>A request will appear on another user's request list, informing them that the original user would like to follow their mood</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User selects to search for another user <br>2. User enters username they would like to follow <br>3. System displays matches <br>4. User selects username from list of matches <br>5. Request is sent to another user associated with the username selected</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -470,11 +470,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. There are no matches for the username searched <br>2. The user is has no connectivity</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- User requests should be received by another user as soon as possible <br>- User requests should not be lost if another user is not online</td>
 </tr>
 </table>
 <br>
@@ -485,19 +485,19 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>GrantFollow</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<tdUser can grant or deny another user's request to follow their moods></td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Select to view requests for following</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
