@@ -497,19 +497,19 @@
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td>Select to view requests for following</td>
+	<td>Select to view requests from other users asking to follow</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User determines whether they want to accept/deny requests</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>1. User has responded to the follow request</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User selects to view their follow request <br>2. System displays all unresolved follow requests sent to the user <br>3. User selects specific request to respond to <br>4. User selects response <br>5. System sends the effects of the response to the other user who requested to follow <br>6. System removes request from the list</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -517,11 +517,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. The user does not have connectivity <br>2. User has no requests</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- User's response should be received by the other user as soon as possible <br>- If the user does not have connectivity, the response will be sent once they have connectivity again <br>- User's response should not be lost if the other user is not online</td>
 </tr>
 </table>
 <br>
@@ -532,31 +532,31 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>DisplayMoodFollowed</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>View basic outline of the most recent mood of all followed users</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>User logs into their account</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>1. The most recent mood of all users that this user is following should be displayed</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User logs into their account <br>2. System displays most recent mood of all users that the user is following</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -564,11 +564,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. User is not following anyone</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- User should be able to scroll to see more recent moods from followed users</td>
 </tr>
 </table>
 <br>
