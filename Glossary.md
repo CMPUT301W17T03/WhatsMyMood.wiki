@@ -10,7 +10,7 @@
 
 <tr>
 	<td>Username</td>
-	<td>Unique character string that represents a users</td>
+	<td>Unique character string that represents a user</td>
 </tr>
 
 <tr>
