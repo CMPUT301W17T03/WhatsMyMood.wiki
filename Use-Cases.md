@@ -233,7 +233,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>Available to user when they add or edit a mood <br> Has presets of social situations that the users can select from for uniformity.</td>
+	<td>Available to user when they add or edit a mood <br>Has presets of social situations that the users can select from for uniformity.</td>
 </tr>
 </table>
 <br>
@@ -250,27 +250,27 @@
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>New User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Creates a new account for the user with a unique username</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Request to create an account</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>App is open on user's device</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>1. A new account will be created for the user <br>2. System informs the user of a successful creation</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User requests to create an account <br>2. User creates an account with their desired unique username <br>3. System informs user of a successful account creation associated with the username provided</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -278,11 +278,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. No username has been selected <br>2. The username is not unique (Existing username already in database)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>Available to the user when they open the app <br>Can only be created if the user has connectivity</td>
 </tr>
 </table>
 <br>
