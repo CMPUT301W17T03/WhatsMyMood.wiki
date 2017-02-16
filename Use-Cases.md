@@ -23,8 +23,7 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on the user's device 
-2. User is logged into their account <br>3. User selects to add a mood <br>4. User requests emotional states</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add a mood <br>4. User requests emotional states</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
