@@ -7,6 +7,12 @@
 	<td>User</td>
 	<td>The person which is engaging with the application</td>
 </tr>
+
+<tr>
+	<td>Username</td>
+	<td>Unique character string that represents a users</td>
+</tr>
+
 <tr>
 	<td>SelectEmotionalState</td>
 	<td>Selects the desired emotional state with consistent emoticons</td>
