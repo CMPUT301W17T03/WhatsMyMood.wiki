@@ -10,13 +10,13 @@
 
 <tr>
 	<td>Username</td>
-	<td>Unique character string that represents a user.<br>
+	<td>
 "A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account."<br>http://www.dictionary.com/browse/username - 02/16/2017</td>
 </tr>
 
 <tr>
 	<td>Database</td>
-	<td>Storage of information that will exist online, and thus separate from an individual instance of the app.</td>
+	<td>"A collection of information that is organized so that it can easily be accessed, managed, and updated"<br>http://searchsqlserver.techtarget.com/definition/database - 02/16/2017</td>
 </tr>
 </table>
 
