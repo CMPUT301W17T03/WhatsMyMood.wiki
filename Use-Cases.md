@@ -293,31 +293,31 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>Login</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Logs the user into the account associated with the unique username</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Request to login to account</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User has entered their username into the proper fields</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>1. User is logged into the account associated with their username <br>2. System indicates user has sucessfully logged in by displaying the username, all associated information, and past actions (mood history)</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User requests to login to their account <br>2. System prompts user for a username <br>3. User enters username <br>4. System checks database for username <br>5. User is logged into their account, if it exists <br>6. System shows correct information related to user account</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -325,14 +325,16 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. No username has been entered <br>2. Username does not exist in the database <br>3. User can only be logged in if they have connectivity <br>- System should warn user of lack of connectivity</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>Available to the user when they open the app</td>
 </tr>
 </table>
 <br>
+
+## **Mood History**
 <table>
 <tr>
 	<td>Number</td>
