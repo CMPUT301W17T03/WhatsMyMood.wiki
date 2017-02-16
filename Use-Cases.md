@@ -93,6 +93,7 @@
 	<td>Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and see one of their own moods</td>
 </tr>
 </table>
+<br>
 
 ## **OTHER DETAILS**
 <table>
@@ -141,360 +142,289 @@
 	<td></td>
 </tr>
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>4</td>
 </tr>
-
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>AttachPhoto</td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
-
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Attaches a photo to a mood</td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Requesting to add/edit a mood</td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into account <br>3. User has added a mood and its corresponding emotional state <br>4. User has decided on a photo  and requests to attach a photo</td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>User has attached a photo to their mood</td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User requests to add a mood <br>2. User successfully enters an emotional state <br>3. User requests to attach a photo <br>4. System displays a prompt that allows the user to attach a photo <br>5. User selects the photo they desire and confirms selection <br>6. System verifies the photo is valid and attaches it to the mood</td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
-	<td></td>
+	<td>1. User requests to edit a mood <br>2. User successfully enters an emotional state <br>3. User requests to attach a photo <br>4. System displays a prompt that allows the user to attach a photo <br>5. User selects the photo they desire and confirms selection <br>6. System verifies the photo is valid and attaches it to the mood</td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>Storage for the photo exceeds 65536 bytes</td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>5</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>6</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>7</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>8</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
-
 <tr>
 	<td>Number</td>
-	<td></td>
+	<td>9</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
-
+<br>
 <table>
 
 <tr>
