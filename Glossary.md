@@ -10,13 +10,21 @@
 
 <tr>
 	<td>Username</td>
-	<td>Unique character string that represents a user.</td>
+	<td>Unique character string that represents a user.<br>
+"A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account."<br>http://www.dictionary.com/browse/username - 02/16/2017</td>
 </tr>
 
 <tr>
 	<td>Database</td>
 	<td>Storage of information that will exist online, and thus separate from an individual instance of the app.</td>
 </tr>
+</table>
+
+<table>
+	<tr>
+		<th align="left">Function</th><th align="left">Definition</th>
+	</tr>
+<tr>
 
 <tr>
 	<td>SelectEmotionalState</td>
