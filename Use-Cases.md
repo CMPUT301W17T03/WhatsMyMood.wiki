@@ -95,7 +95,7 @@
 </table>
 <br>
 
-## **OTHER DETAILS**
+## **Other Details**
 <table>
 <tr>
 	<td>Number</td>
@@ -197,35 +197,35 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>AddSocialSituation</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Attach a social situation to a mood event</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>User requests to add a social situation to their mood</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User requests to add or edit a mood <br>4. User has decided on a social situation and requests to add a social situation</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>Social situation is applied to the mood the user is adding or editing</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User adds a mood <br>2. User selects their social situation <br>3. User inputs additional information about their social situation (Ex. Alone, with John Doe, with Friends) <br>4. User finalizes their social situation <br>5. System adds social situation to the corresponding mood that was being added</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
-	<td></td>
+	<td>1. User edits a mood <br>2. User selects their social situation <br>3. User inputs additional information about their social situation (Ex. Alone, with John Doe, with Friends) <br>4. User finalizes their social situation <br>5. System adds social situation to the corresponding mood that was being edited</td>
 </tr>
 <tr>
 	<td>Exceptions</td>
@@ -233,10 +233,12 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>Available to user when they add or edit a mood <br> Has presets of social situations that the users can select from for uniformity.</td>
 </tr>
 </table>
 <br>
+
+## **Profile**
 <table>
 <tr>
 	<td>Number</td>
@@ -244,7 +246,7 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>Create Account</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
