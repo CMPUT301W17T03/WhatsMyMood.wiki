@@ -46,10 +46,7 @@
 	<td>Available to the user if they are on their own page or browsing their timeline</td>
 </tr>
 </table>
-
 <br>
-<br>
-
 <table>
 <tr>
 	<td>Number</td>
