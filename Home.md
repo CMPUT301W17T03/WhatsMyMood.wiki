@@ -1,3 +1,1 @@
-<table>
-<tr> <td>User</td><td>A person</td></tr>
-</table>
+<h1>The Home of Meany Inc</h1>
