@@ -1,182 +1,149 @@
-# **MOODS**
+## **Moods**
 
 <table>
-
 <tr>
 	<td>Number</td>
 	<td>1</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td>SelectEmotionalState</td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td>User</td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td>Selects the desired emotional state with consistent emoticons</td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td>Request to select an emotional state</td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
-	<td><br>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add a mood <br>4. User requests emotional states</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add a mood <br>4. User requests emotional states</td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td>An emotional state will have been selected with an appropriate emoticon depicting the emotional state</td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
-	<td><br>1. User requests to add a mood <br>2. System displays options for emotional states that the user can select (Will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise) <br>3. User selects/enters desired emotional state <br>4. User confirms selection <br>5. System confirms the emotional state <br>6. System applies the emotional state to the mood</td>
+	<td>1. User requests to add a mood <br>2. System displays options for emotional states that the user can select (Will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise) <br>3. User selects/enters desired emotional state <br>4. User confirms selection <br>5. System confirms the emotional state <br>6. System applies the emotional state to the mood</td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
-	<td><br>1. User requests to edit a mood <br>2. System displays options for emotional states that the user can select (Will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise) <br>3. User selects/enters desired emotional state <br>4. User confirms selection <br>5. System confirms the emotional state <br>6. System applies the emotional state to the mood</td>
+	<td>1. User requests to edit a mood <br>2. System displays options for emotional states that the user can select (Will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise) <br>3. User selects/enters desired emotional state <br>4. User confirms selection <br>5. System confirms the emotional state <br>6. System applies the emotional state to the mood</td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td>Available to the user if they are on their own page or browsing their timeline</td>
 </tr>
-
 </table>
 
-<table>
+<br>
+<br>
+<br>
 
+<table>
 <tr>
 	<td>Number</td>
 	<td>2</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td>ViewMoodDetails</td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td>User</td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td>View details of a mood in the user's mood history</td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td>Request to view a mood</td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
-	<td><br>1. App is open on the user's device <br>2. User is logged into their account <br>3. User has chosen a mood to view</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User has chosen a mood to view</td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td>An existing mood in the user's mood history will be viewed with additional details</td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
-	<td><br>1. User requests to view details of a mood <br>2. User views a mood</td>
+	<td>1. User requests to view details of a mood <br>2. User views a mood</td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
-	<td><br>1. There is no mood in the mood history <br>2. The mood has no additional details</td>
+	<td>1. There is no mood in the mood history <br>2. The mood has no additional details</td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td>Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and see one of their own moods</td>
 </tr>
-
 </table>
 
-
-# **OTHER DETAILS**
+## **OTHER DETAILS**
 <table>
-
 <tr>
 	<td>Number</td>
 	<td>3</td>
 </tr>
-
 <tr>
 	<td>Name</td>
 	<td>SetMoodMessage</td>
 </tr>
-
 <tr>
 	<td>Participating Actors</td>
 	<td>User</td>
 </tr>
-
 <tr>
 	<td>Goals</td>
 	<td>Adds a message to a mood</td>
 </tr>
-
 <tr>
 	<td>Triggers</td>
 	<td>Request to add/edit a mood</td>
 </tr>
-
 <tr>
 	<td>Pre-Condition</td>
-	<td><br>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add a mood <br>4. User has decided on a message to apply to the mood</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add a mood <br>4. User has decided on a message to apply to the mood</td>
 </tr>
-
 <tr>
 	<td>Post-Condition</td>
 	<td>A mood message will be assigned to the mood in question</td>
 </tr>
-
 <tr>
 	<td>Basic Flow</td>
-	<td><br>1. User requests to add a mood <br>2. System displays text field to input message <br>3. User enters desired message <br>4. User confirms selection <br>5. System links the message to the edited mood</td>
+	<td>1. User requests to add a mood <br>2. System displays text field to input message <br>3. User enters desired message <br>4. User confirms selection <br>5. System links the message to the edited mood</td>
 </tr>
-
 <tr>
 	<td>Alternate Flows</td>
 	<td></td>
 </tr>
-
 <tr>
 	<td>Exceptions</td>
-	<td><br>Message is too long <br>- System prompts user to shorten the message</td>
+	<td>Message is too long <br>- System prompts user to shorten the message</td>
 </tr>
-
 <tr>
 	<td>Qualities</td>
 	<td></td>
 </tr>
-
 </table>
 
 <table>
