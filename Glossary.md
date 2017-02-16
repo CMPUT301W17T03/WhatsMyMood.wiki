@@ -5,12 +5,17 @@
 
 <tr>
 	<td>User</td>
-	<td>The person which is engaging with the application</td>
+	<td>The person which is engaging with the application.<br> " a person or thing that uses something " <br> https://www.merriam-webster.com/dictionary/user</td>
 </tr>
 
 <tr>
 	<td>Username</td>
-	<td>Unique character string that represents a user</td>
+	<td>Unique character string that represents a user.</td>
+</tr>
+
+<tr>
+	<td>Database</td>
+	<td>Storage of information that will exist online, and thus separate from an individual instance of the app.</td>
 </tr>
 
 <tr>
