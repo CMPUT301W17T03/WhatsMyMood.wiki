@@ -5,7 +5,7 @@
 
 <tr>
 	<td>User</td>
-	<td>The person which is engaging with the application.<br> " a person or thing that uses something " <br> https://www.merriam-webster.com/dictionary/user</td>
+	<td>The person which is engaging with the application.<br> "a person or thing that uses something" <br> https://www.merriam-webster.com/dictionary/user - 02/16/2017</td>
 </tr>
 
 <tr>
