@@ -32,7 +32,7 @@
 </tr>
 <tr>
 	<td>ViewMoodDetails</td>
-	<td>Views details of a mood in the user’s mood history</td>
+	<td>View details of a mood</td>
 </tr>
 <tr>
 	<td>SetMoodMessage</td>
