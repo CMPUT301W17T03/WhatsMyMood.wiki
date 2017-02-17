@@ -5,8 +5,8 @@
 <body>
 <h2>Project License: </h2>
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Apache License<br>
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version 2.0, January 2004<br>
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://www.apache.org/licenses/</p>
+ &nbsp;&nbsp;&nbsp;Version 2.0, January 2004<br>
+  http://www.apache.org/licenses/</p>
 
 <body>
 <footer>
