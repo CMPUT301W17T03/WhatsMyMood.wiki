@@ -3,16 +3,96 @@
 		<th align="left">Word</th><th align="left">Definition</th>
 	</tr>
 <tr>
-	<td>Database</td>
-	<td>"A collection of information that is organized so that it can easily be accessed, managed, and updated"<br>http://searchsqlserver.techtarget.com/definition/database - 02/16/2017</td>
+	<td>Alternate Flow</td>
+	<td>"A sequence of events that is different than the basic flow but results in the same outcome." 
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
+	<td>App</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Basic Flow</td>
+	<td>"The sequence of events that occur during a use case." 
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Connectivity</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Database</td>
+	<td>"A collection of information that is organized so that it can easily be accessed, managed, and updated."<br>http://searchsqlserver.techtarget.com/definition/database - 02/16/2017</td>
+</tr>
+<tr>
+<tr>
+	<td>Emoticons</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Emotional State</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Exception</td>
+	<td>"Some alternate scenario to the basic flow in which alternate steps are followed." 
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Glossary</td>
+	<td>"A list of terms with definitions that relate to a specific software product." 
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Goal, Use Case</td>
+	<td>"The desired outcome once the flow of a use case is complete." 
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
 	<td>Mood</td>
 	<td></td>
 </tr>
 <tr>
+	<td>Participating Actors</td>
+	<td>"A role that is involved in the task for a use case."
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Post-Condition</td>
+	<td>"Some condition that is the result of the flow of a use case."
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Pre-Condition</td>
+	<td>"Some condition that needs to occur or exist before the flow of a use case can occur."
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Qualities, Use Case</td>
+	<td>"An expectation of the qualities that should be met by a use case."
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong (reworded slightly) - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Storyboard</td>
+	<td>"A sequential, visual representation of interacting with a product."
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
+	<td>System</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Trigger</td>
+	<td>"An event that triggers the flow of a use case to occur."
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Use Case</td>
+	<td>"A description of a task that an actor performs with the product to achieve a certain goal."
+<br>"Client Needs and Software Requirements - Glossary" provided by Ken Wong - 02/17/2017</td>
+</tr>
+<tr>
 	<td>User</td>
-	<td>The person which is engaging with the application.<br> "a person or thing that uses something" <br> https://www.merriam-webster.com/dictionary/user - 02/16/2017</td>
+	<td>The person which is engaging with the application.<br> "a person or thing that uses something." <br> https://www.merriam-webster.com/dictionary/user - 02/16/2017</td>
 </tr>
 <tr>
 	<td>Username</td>
@@ -33,7 +113,7 @@
 </tr>
 <tr>
 	<td>AddSocialSituation</td>
-	<td>Attach a social situation to a mood event</td>
+	<td>Attach a social situation to a mood event.</td>
 </tr>
 <tr>
 	<td>AdjustMapFilters</td>
@@ -45,11 +125,11 @@
 </tr>
 <tr>
 	<td>AttachPhoto</td>
-	<td>User has attached a photo to their mood</td>
+	<td>User has attached a photo to their mood.</td>
 </tr>
 <tr>
 	<td>CreateAccount</td>
-	<td>Creates a new account for the user with a unique username</td>
+	<td>Creates a new account for the user with a unique username.</td>
 </tr>
 <tr>
 	<td>DeleteMood</td>
@@ -89,18 +169,18 @@
 </tr>
 <tr>
 	<td>SelectEmotionalState</td>
-	<td>Selects the desired emotional state with consistent emoticons</td>
+	<td>Selects the desired emotional state with consistent emoticons.</td>
 </tr>
 <tr>
 	<td>SetMoodMessage</td>
-	<td>Adds a message to a mood no more than 20 characters or 3 words </td>
+	<td>Adds a message to a mood no more than 20 characters or 3 words.</td>
 </tr>
 <tr>
 	<td>ViewMap</td>
-	<td>Displays a map of mood events of every participant you are following including yourself. </td>
+	<td>Displays a map of mood events of every participant you are following including yourself.</td>
 </tr>
 <tr>
 	<td>ViewMoodDetails</td>
-	<td>View details of a mood</td>
+	<td>View details of a mood.</td>
 </tr>
 </table>
