@@ -40,7 +40,7 @@
 </tr>
 <tr>
 	<td>Emotional State</td>
-	<td>"the state of a person's emotions (especially with regard to pleasure or dejection)"
+	<td>"The state of a person's emotions (especially with regard to pleasure or dejection)."
 <br>http://www.thefreedictionary.com/emotional+state - 02/17/2017</td>
 </tr>
 <tr>
