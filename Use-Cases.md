@@ -190,7 +190,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to users when they are adding or editing a mood <br>- Allow user to take a picture within the app</td>
+	<td>- Available to users when they are adding or editing a mood <br>- Allow user to take a picture within the add/edit mood field</td>
 </tr>
 </table>
 <br>
