@@ -851,7 +851,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No emotional state is selected (Occurs at Step 5 of Basic Flow)<br>&emsp;- System should not add a new mood entry <br>&emsp;- System informs user that they need to enter a mood</td>
+	<td>1. No emotional state is selected (Occurs at Step 5 of Basic Flow)<br>&emsp;- System should not add a new mood entry <br>&emsp;- System informs user that they need to enter a mood <br>2. User does not have connectivity (Occurs at Step 6 of Basic Flow) <br>&emsp;- System informs user they do not have connectivity <br>&emsp;- System queues the changes and applies them when connected</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -898,7 +898,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td><br>1. User does not have connectivity (Occurs at Step 6 of Basic Flow) <br>&emsp;- System informs user they do not have connectivity <br>&emsp;- System queues the changes and applies them when connected </td>
+	<td>1. User does not have connectivity (Occurs at Step 6 of Basic Flow) <br>&emsp;- System informs user they do not have connectivity <br>&emsp;- System queues the changes and applies them when connected </td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -945,7 +945,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. User does not have connectivity (Occurs at Step 6 of Basic Flow) <br>&emsp;- System informs user they do not have connectivity <br>&emsp;- System queues the changes and applies them when connected </td>
+	<td>1. User does not have connectivity (Occurs at Step 2 of Basic Flow) <br>&emsp;- System informs user they do not have connectivity <br>&emsp;- System queues the changes and applies them when connected </td>
 </tr></td>
 </tr>
 <tr>
