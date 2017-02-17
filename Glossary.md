@@ -83,7 +83,8 @@
 </tr>
 <tr>
 	<td>System</td>
-	<td></td>
+	<td>"A set of detailed methods, procedures and routines created to carry out a specific activity, perform a duty, or solve a problem."
+<br>http://www.businessdictionary.com/definition/system.html - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Trigger</td>
