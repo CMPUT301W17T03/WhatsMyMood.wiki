@@ -176,19 +176,19 @@
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to add a mood <br>2. User requests to attach a photo <br>3. System displays a prompt that allows the user to select a photo to attach <br>4. User selects the photo they desire and confirms selection <br>5. System verifies the photo is valid and attaches it to the mood</td>
+	<td>1. User requests to add a mood <br>2. User requests to attach a photo <br>3. System displays a prompt that allows the user to select a photo to attach <br>4. User selects the photo they desire and confirms selection <br>5. System verifies the photos validity <br>6. System attaches photo to mood</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
-	<td>1. User requests to edit a mood <br>2. User requests to attach a photo <br>3. System displays a prompt that allows the user to select a photo to attach <br>4. User selects the photo they desire and confirms selection <br>5. System verifies the photo is valid and attaches it to the mood</td>
+	<td>1. User requests to edit a mood <br>2. User requests to attach a photo <br>3. System displays a prompt that allows the user to select a photo to attach <br>4. User selects the photo they desire and confirms selection <br>5. System verifies the photos validity <br>6. System attaches photo to mood</td>
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. Storage for the photo exceeds 65536 bytes</td>
+	<td>1. Storage for the photo exceeds 65536 bytes (Occurring at step 5 of Basic Flow or Alternate Flow)<br>- System asks user if they want to scale down selected photo</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- Available to users when they are adding or editing a mood</td>
 </tr>
 </table>
 <br>
