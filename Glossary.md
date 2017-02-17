@@ -29,7 +29,8 @@
 <tr>
 <tr>
 	<td>Emoticons</td>
-	<td></td>
+	<td>"A digital icon or a sequence of keyboard symbols that serves to represent a facial expression, as :) for a smiling face. Emoticons are used in a digital message or text to convey the writer’s emotions or clarify intent."
+<br>http://www.dictionary.com/browse/emoticons?s=t - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Emotional State</td>
