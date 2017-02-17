@@ -605,7 +605,7 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to filter their mood history <br>2. </td>
+	<td>1. User requests to filter their mood history <br>2. Systems offer to filter mood based on if they occurred in the most recent week, moods that match a particular mood, or based on matching a word in the "reason for mood" message <br>3. User selects one of these filter options and enters the needed information for the filter <br>4. System displays filtered results</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -613,11 +613,11 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. There are no moods in the user's mood history</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- User should be able to scroll to see more of their filtered mood history <br>2. Filters should be accurate</td>
 </tr>
 </table>
 <br>
@@ -628,43 +628,43 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>AttachCurrentLocation</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Attach a location to the user's mood</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>User requests to add current location</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on user's device <br>2. User is adding or editing a mood event <br>3. User requests to add current location</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>The current location is attached to user's mood event</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1.User requests to add a mood <br>2. User requests to attach their current location to their mood <br>3. User selects location they want to add <br>4. User confirms selection <br>5. System adds location of the mood to the corresponding mood <br>6. System confirms the successful attachment of the location</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
-	<td></td>
+	<td>1.User requests to edit a mood <br>2. User requests to attach their current location to their mood <br>3. User selects location they want to add <br>4. User confirms selection <br>5. System adds location of the mood to the corresponding mood <br>6. System confirms the successful attachment of the location</td>
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. User's device cannot find its current location</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- Available to the user if they are on their own page or browsing their timeline</td>
 </tr>
 </table>
 <br>
@@ -675,31 +675,31 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>AdjustMapFilters</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>View specific information that the user desires to see on the map</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>User requests to filter what they see on the map or the information that is displayed on the map</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on user's device <br>2. User is logged into their account <br>3. User applies filters to theri mood history or mood following list <br>4. User requests to view the map</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>A map will display mood events of filtered participants</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User selects the option to change the filter <br>2. User selects filters to enable and disable <br>3. User finalizes their selection <br>4. System fetches information that the user wants to filter, displaying it in its designated location with the mood and extra information selected by the user</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -722,31 +722,31 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>ViewMap</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Displays a map of mood events of every participant the user is following including themselves</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Request for a map</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to view the map</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>A map will display mood events of participants within a 5km radius of the user's current location</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User selects to view a map <br>2. System displays a map with the emotional states and usernames of participants within a 5km radius of the user's current location <br>3. User exits the map <br>4. Previous page is displayed</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -754,14 +754,16 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. There are no other participants in a 5km radius of the user's current location <br>- System will inform the user that there are no other participants within a 5km radius</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- Available to the user if they're on their own page or browsing their timeline <br>- User can scroll to increase the view of the map</td>
 </tr>
 </table>
 <br>
+
+## **Offline Behaviour**
 <table>
 <tr>
 	<td>Number</td>
@@ -769,31 +771,31 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>AddMood</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Adds and displays a mood in the user's mood history</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Request to add a mood</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User requests to add a mood <br>4. User has decided on an emotional state and any other additional details</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>A mood will be added to the user's history</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User requests to add a mood <br>2. System displays relevant options for the user (Type of mood, Reason for mood, Social situation etc.) <br>3. User selects/enters the desired options <br>4. User confirms selection <br>5. System stores the new mood into the database <br>6. System edits user's mood history to include new mood</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -801,11 +803,11 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. No emotional state is selected <br>- System should not add a new mood entry</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- Available to the user if the are on their own page or browsing their timeline <br>- Will be posted immediately if the user has connectivity <br>- The mood added will be at the top of the user's page</td>
 </tr>
 </table>
 <br>
@@ -816,31 +818,31 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>EditMood</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Edits a mood in the user's mood history</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Request to edit a mood</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. User is logged into their account <br>2. User has chosen a mood to edit</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>Existing mood chosen in the user's mood history will be edited</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User selects a mood to edit <br>2. System shows existing information on the mood selected <br>3. System shows blank areas for missing information <br>4. User edits desired information <br>5. User confirms changes <br>6. System alters mood entry</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -848,11 +850,11 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. There is no mood in the user's mood history <br>2. User does not have connectivity</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- Available to the user if they are on their own page (Looking at mood history) or if they see one of their old moods on their timeline <br>- Will be changed immediately if the user has connectivity or changed once the user has connectivity <br>- Changes should be stored until the user has connectivity again</td>
 </tr>
 </table>
 <br>
@@ -863,31 +865,31 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>DeleteMood</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Delete a mood in the user's mood history</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Request to delete a mood</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. User is logged into their account <br>2. User has chosen a mood to delete</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>Existing mood chosen will be deleted from the user's mood history</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User requests to delete a mood <br>2. System deletes the mood selected from the database <br>3. System confirms the successful deletion of the mood</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -895,10 +897,10 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. There are no moods in the mood history</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- Available to the user if they are on their own page (Looking at mood history)  or if they see one of their old moods on their timeline <br>- Will be deleted immediately if the user has connectivity or deleted once the user has connectivity</td>
 </tr>
 </table>
