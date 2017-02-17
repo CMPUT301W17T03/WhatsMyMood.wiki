@@ -3,6 +3,12 @@
 		<th align="left">Word</th><th align="left">Definition</th>
 	</tr>
 <tr>
+	<td>Account</td>
+	<td>"A collection of data associated with a particular user of a multiuser computer system." 
+<br>http://www.encyclopedia.com/computing/dictionaries-thesauruses-pictures-and-press-releases/user-account - 02/17/2017
+<br>Each account comprises of a unique username and phone hash, which are associated the user's moods, followers, and followees, and a limited storage space.</td>
+</tr>
+<tr>
 	<td>Alternate Flow</td>
 	<td>"A sequence of events that is different than the basic flow but results in the same outcome." 
 <br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
@@ -43,6 +49,16 @@
 <br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
+	<td>Followee</td>
+	<td>"A person who is being tracked on a social media website or application."
+<br>https://en.oxforddictionaries.com/definition/followee - 02/17/2017</td>
+</tr>
+<tr>
+	<td>Follower</td>
+	<td>"Someone who is tracking a particular person, group, organization, etc. on a social media website or application."
+<br>https://en.oxforddictionaries.com/definition/follower - 02/17/2017</td>
+</tr>
+<tr>
 	<td>Glossary</td>
 	<td>"A list of terms with definitions that relate to a specific software product." 
 <br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
@@ -52,9 +68,11 @@
 	<td>"The desired outcome once the flow of a use case is complete." 
 <br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
+<tr>
 	<td>Mood</td>
 	<td>"A state or quality of feeling at a particular time."
-<br>http://www.dictionary.com/browse/mood?s=t - 02/17/2017<br> In the context of WhatsMyMood, mood will refer to a complete entry. This will include the emotional state and any other additional details entered by the user. </td>
+<br>http://www.dictionary.com/browse/mood?s=t - 02/17/2017
+<br>In the context of WhatsMyMood, mood will refer to a complete entry. This will include the emotional state and any other additional details entered by the user. </td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
