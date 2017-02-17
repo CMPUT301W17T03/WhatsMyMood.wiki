@@ -112,7 +112,7 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>Adds/Changes a message to a mood</td>
+	<td>Adds a message to a mood or changes a moods message</td>
 </tr>
 <tr>
 	<td>Triggers</td>
