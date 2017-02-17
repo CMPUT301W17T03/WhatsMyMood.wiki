@@ -20,12 +20,12 @@
 
 <tr>
 <td>4</td>
-<td></td>
+<td>Mar 7 2017</td>
 </tr>
 
 <tr>
 <td>5</td>
-<td></td>
+<td>Mar 7 2017</td>
 </tr>
 
 <tr>
