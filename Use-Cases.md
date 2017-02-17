@@ -120,11 +120,11 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add a mood <br>4. User has decided on a message to apply to the mood</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add/edit a mood <br>4. User has decided on a message to apply to the mood</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>A mood message will be assigned to the mood in question</td>
+	<td>A mood message will be assigned to the selected mood</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
