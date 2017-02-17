@@ -116,7 +116,7 @@
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td>Request to add/edit a message to a mood</td>
+	<td>Request to add/edit a message for a mood</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
