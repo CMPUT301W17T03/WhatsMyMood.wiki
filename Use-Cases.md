@@ -665,7 +665,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- User should be able to scroll to see more of their filtered mood history <br>2. Filters should be accurate</td>
+	<td>1. User should be able to scroll to see more of their filtered mood history <br>2. Filters should be accurate</td>
 </tr>
 </table>
 <br>
