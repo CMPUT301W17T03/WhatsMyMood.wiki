@@ -4,9 +4,9 @@
 </header>
 <body>
 <h2>Project License: </h2>
-<p> &nbsp&nbsp&nbsp&nbsp Apache License<br>
- &nbsp&nbsp Version 2.0, January 2004<br>
- &nbsp&nbsp http://www.apache.org/licenses/</p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Apache License<br>
+ &nbsp;&nbsp; Version 2.0, January 2004<br>
+ &nbsp;&nbsp; http://www.apache.org/licenses/</p>
 
 <body>
 <footer>
