@@ -87,7 +87,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. User does not have connectivity (Occuring at Step 2 in Basic Flow) <br>- System will inform user that mood details could not be fetched</td>
 </tr>
 <tr>
 	<td>Qualities</td>
