@@ -882,7 +882,7 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. User is logged into their account <br>2. User has chosen a mood to edit</td>
+	<td>1. User is logged into their account <br><br>2. User has navigated to their mood history <br>3. User has chosen a mood to edit</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
@@ -902,7 +902,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are on their own page (Looking at mood history) or if they see one of their old moods on their timeline <br>- Will be changed immediately if the user has connectivity or changed once the user has connectivity <br>- Changes should be stored until the user has connectivity again</td>
+	<td>- Available to the user if they are looking at mood history <br>- Will be changed immediately if the user has connectivity or changed once the user has connectivity <br>- Changes should be stored until the user has connectivity again</td>
 </tr>
 </table>
 <br>
@@ -949,6 +949,6 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are on their own page (Looking at mood history)  or if they see one of their old moods on their timeline <br>- Will be deleted immediately if the user has connectivity or deleted once the user has connectivity</td>
+	<td>- Available to the user if they are looking at mood history <br>- Will be deleted immediately if the user has connectivity or deleted once the user has connectivity</td>
 </tr>
 </table>
