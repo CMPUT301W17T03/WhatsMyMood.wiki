@@ -176,11 +176,11 @@
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to add a mood <br>2. User successfully enters an emotional state <br>3. User requests to attach a photo <br>4. System displays a prompt that allows the user to attach a photo <br>5. User selects the photo they desire and confirms selection <br>6. System verifies the photo is valid and attaches it to the mood</td>
+	<td>1. User requests to add a mood <br>2. User requests to attach a photo <br>3. System displays a prompt that allows the user to select a photo to attach <br>4. User selects the photo they desire and confirms selection <br>5. System verifies the photo is valid and attaches it to the mood</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
-	<td>1. User requests to edit a mood <br>2. User successfully enters an emotional state <br>3. User requests to attach a photo <br>4. System displays a prompt that allows the user to attach a photo <br>5. User selects the photo they desire and confirms selection <br>6. System verifies the photo is valid and attaches it to the mood</td>
+	<td>1. User requests to edit a mood <br>2. User requests to attach a photo <br>3. System displays a prompt that allows the user to select a photo to attach <br>4. User selects the photo they desire and confirms selection <br>5. System verifies the photo is valid and attaches it to the mood</td>
 </tr>
 <tr>
 	<td>Exceptions</td>
