@@ -128,7 +128,7 @@
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to add a mood <br>2. System displays text field to input message <br>3. User enters desired message <br>4. User confirms selection <br>5. System links the message to the edited mood</td>
+	<td>1. User requests to add a mood <br>2. System displays text field to input message <br>3. User selects text field <br>4. User enters desired message <br>5. User confirms selection <br>6. System links the message to the edited mood</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
