@@ -132,11 +132,11 @@
 </tr>
 <tr>
 	<td>Alternate Flows</td>
-	<td></td>
+	<td>1. User requests to edit a mood <br>2. System displays text field to input message <br>3. User selects text field <br>4. User enters desired message <br>5. User confirms selection <br>6. System links the message to the edited mood</td>
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. Message is too long <br>- System prompts user to shorten the message</td>
+	<td>1. Message is over 20 characters or over 3 words <br>- System prompts user to shorten the message</td>
 </tr>
 <tr>
 	<td>Qualities</td>
