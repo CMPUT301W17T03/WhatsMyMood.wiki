@@ -5,7 +5,7 @@
 <tr>
 	<td>Alternate Flow</td>
 	<td>"A sequence of events that is different than the basic flow but results in the same outcome." 
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>App</td>
@@ -15,7 +15,7 @@
 <tr>
 	<td>Basic Flow</td>
 	<td>"The sequence of events that occur during a use case." 
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Connectivity</td>
@@ -37,17 +37,17 @@
 <tr>
 	<td>Exception</td>
 	<td>"Some alternate scenario to the basic flow in which alternate steps are followed." 
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Glossary</td>
 	<td>"A list of terms with definitions that relate to a specific software product." 
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Goal, Use Case</td>
 	<td>"The desired outcome once the flow of a use case is complete." 
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 	<td>Mood</td>
 	<td></td>
@@ -55,27 +55,27 @@
 <tr>
 	<td>Participating Actors</td>
 	<td>"A role that is involved in the task for a use case."
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
 	<td>"Some condition that is the result of the flow of a use case."
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
 	<td>"Some condition that needs to occur or exist before the flow of a use case can occur."
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Qualities, Use Case</td>
 	<td>"An expectation of the qualities that should be met by a use case."
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong (reworded slightly) - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong (reworded slightly) - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Storyboard</td>
 	<td>"A sequential, visual representation of interacting with a product."
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>System</td>
@@ -89,7 +89,7 @@
 <tr>
 	<td>Use Case</td>
 	<td>"A description of a task that an actor performs with the product to achieve a certain goal."
-<br>Client Needs and Software Requirements - Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>User</td>
