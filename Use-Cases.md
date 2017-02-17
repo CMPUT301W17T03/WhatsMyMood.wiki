@@ -184,7 +184,9 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. Storage for the photo exceeds 65536 bytes (Occurring at step 5 of Basic Flow or Alternate Flow)<br>- System asks user if they want to scale down selected photo</td>
+	<td>1. Storage for the photo exceeds 65536 bytes (Occurring at step 5 of Basic Flow or Alternate Flow)<br>- System asks user if they want to scale down selected photo
+<br>   - System prompts user to select a new photo if user selects no
+<br>   - System scales down selected photo and attaches it to mood if user selects yes</td>
 </tr>
 <tr>
 	<td>Qualities</td>
