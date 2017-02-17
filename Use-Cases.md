@@ -91,7 +91,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are viewing their personal mood history or if they're browsing the moods of the people they follow<br>- All information related to mood should be displayed clearly and in their entirety (e.i. no cut off text or low quality images </td>
+	<td>- Available to the user if they are viewing their personal mood history or if they're browsing the moods of the people they follow<br>- All information related to mood should be displayed clearly and in their entirety (e.i. no cut off text or low quality images) </td>
 </tr>
 </table>
 <br>
@@ -112,7 +112,7 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>Adds a message to a mood no more than 20 characters or 3 words</td>
+	<td>Add a message/comment to a mood</td>
 </tr>
 <tr>
 	<td>Triggers</td>
@@ -137,11 +137,11 @@
 <tr>
 	<td>Exceptions</td>
 	<td>1. Message is over 20 characters or over 3 words (Occurring at step 5 in Basic Flow or Alternate Flow) <br>- System prompts user to shorten the message
-<br>- System does not link the message to the edited mood</td>
+<br>- System does not link the message to the edited mood (Occurring at step 6. in Basic Flow or Alternate Flow) </td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to users wherever they can add or edit a mood</td>
+	<td>- Available to users wherever they can add or edit a mood<br>- User should be restricted to adding a message of length no more than 20 characters or 3 words</td>
 </tr>
 </table>
 <br>
@@ -209,15 +209,15 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>Attach a social situation to a mood event</td>
+	<td>Attach a social situation to a mood</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td>Requests to add a social situation to selected mood</td>
+	<td>User requests to add a social situation to selected mood</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User requests to add or edit a mood <br>4. User has decided on a social situation and requests to add a social situation</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User requests to add or edit a mood <br>4. User has decided on a social situation</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
@@ -225,7 +225,7 @@
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User adds a mood <br>2. User selects their social situation <br>3. User inputs additional information about their social situation (Ex. Alone, with John Doe, with Friends) <br>4. User finalizes their social situation <br>5. System adds social situation to the corresponding mood that was being added</td>
+	<td>1. User adds a mood <br>2. System displays text box <br>3. User inputs additional information about their social situation (Ex. Alone, with John Doe, with Friends) <br>4. User finalizes their social situation <br>5. System adds social situation to the corresponding mood that was being added</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -256,7 +256,7 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>User sets the date of a new or existing mood. </td>
+	<td>Set the date of a new or existing mood </td>
 </tr>
 <tr>
 	<td>Triggers</td>
@@ -316,11 +316,11 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>1. A new account will be created for the user <br>2. System informs the user of a successful creation</td>
+	<td>1. A new account will be created for the user<br>2. System informs the user of a successful creation <br>3. Username will be stored in the database</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to create an account <br>2. User creates an account with their desired unique username <br>3. System informs user of a successful account creation associated with the username provided</td>
+	<td>1. User requests to create an account <br>2. User enters their desired unique username <br>3. System informs user of a successful account creation associated with the username provided</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -328,7 +328,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No username has been selected <br>2. The username is not unique (Existing username already in database)</td>
+	<td>1. No username has been selected <br>2. The username is not unique (username already exists in database)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
