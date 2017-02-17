@@ -112,7 +112,7 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>Adds a message to a mood or changes a moods message</td>
+	<td>Adds a message to a mood no more than 20 characters or 3 words</td>
 </tr>
 <tr>
 	<td>Triggers</td>
