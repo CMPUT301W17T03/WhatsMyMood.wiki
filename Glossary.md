@@ -134,7 +134,7 @@
 <tr>
 <tr>
 	<td>AddMood</td>
-	<td>Adds and displays a mood in the user’s mood history.</td>
+	<td>Adds a mood in the user’s mood history.</td>
 </tr>
 <tr>
 	<td>AddSocialSituation</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 	<td>AdjustMapFilters</td>
-	<td>View specific information that the user desires to see on the map.</td>
+	<td>change the filter applied to view specific information that the user desires to see on the map.</td>
 </tr>
 <tr>
 	<td>AttachCurrentLocation</td>
@@ -150,7 +150,7 @@
 </tr>
 <tr>
 	<td>AttachPhoto</td>
-	<td>User has attached a photo to their mood.</td>
+	<td>attach a photo to the user's mood.</td>
 </tr>
 <tr>
 	<td>CreateAccount</td>
@@ -162,27 +162,27 @@
 </tr>
 <tr>
 	<td>DisplayMoodFollowed</td>
-	<td>View basic outline of the most recent mood of all followed users.</td>
+	<td>View the basic outline of the most recent mood of all followed users.</td>
 </tr>
 <tr>
 	<td>DisplayMoodHistory</td>
-	<td>View basic outline of user’s own mood history.</td>
+	<td>View the basic outline of user’s own mood history.</td>
 </tr>
 <tr>
 	<td>EditMood</td>
-	<td>Edits a mood in the user’s mood history.</td>
+	<td>Edit a mood in the user’s mood history.</td>
 </tr>
 <tr>
 	<td>FilterMoodFollow</td>
-	<td>View list of most recent moods of all users follow that has been based through one or more filters.</td>
+	<td>View list of most recent moods of all users follow that has been passed through one or more filters.</td>
 </tr>
 <tr>
 	<td>FilterMoodHistory</td>
-	<td>View a mood history that has been based through one or more filters.</td>
+	<td>View a mood history that has been passed through one or more filters.</td>
 </tr>
 <tr>
 	<td>GrantFollow</td>
-	<td>User can grant or deny another user’s request to follow their moods.</td>
+	<td>User grants or denies another user’s request to follow their moods.</td>
 </tr>
 <tr>
 	<td>Login</td>
@@ -190,7 +190,7 @@
 </tr>
 <tr>
 	<td>RequestFollow</td>
-	<td>User has their friend’s moods appear on my mood feed.</td>
+	<td>User requests to have another user's recent moods appear on recent mood feed.</td>
 </tr>
 <tr>
 	<td>SelectEmotionalState</td>
