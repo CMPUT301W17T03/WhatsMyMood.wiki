@@ -248,7 +248,7 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td>AddDate</td>
+	<td>AddMood</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
@@ -256,23 +256,23 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>Add a new mood to users mood history.</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td> User selects to add a new mood.</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>User must be logged into their account</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>1. User has new mood in their mood history</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1.Systems offers user options to SelectAnEmotionalState, SelectMoodMessage, AttachPhoto, and AddEmotionalState <br>2. User selects any or all options they would like for current mood <br></td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
