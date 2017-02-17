@@ -268,23 +268,23 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>1. User has new mood in their mood history</td>
+	<td>The date for a mood has changed</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1.Systems offers user options to SelectAnEmotionalState, SelectMoodMessage, AttachPhoto, and AddEmotionalState <br>2. User selects any or all options they would like for current mood <br></td>
+	<td>1. User selects to add a mood <br>2. Systems displays field where user can enter date <br>3. User enters desired date<br>4. User confirms date<br>5. Systems attaches entered date to mood
 </tr>
 <tr>
 	<td>Alternate Flows</td>
-	<td></td>
+	<td>2. User selects to edit mood <br>2. System displays existing date<br>3. User adjust date value<br>4. User confirms date<br>5. Systems attaches entered date to mood</td>
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. Users enters an invalid date value<br>2. User does not have existing date when editing a mood</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>- Available to user when they add or edit a mood <br>- Set to current date when not specified by user<br>-Limits user to only enter valid dates</td>
 </tr>
 </table>
 <br>
