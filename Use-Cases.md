@@ -43,7 +43,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are on their own page or browsing their timeline.<br>This includes 
+	<td>- Available to the user if they are on their own page or browsing their timeline.<br>- This includes 
 the filter or add mood options unless something is covering the button, like a keyboard.
 </td>
 </tr>
