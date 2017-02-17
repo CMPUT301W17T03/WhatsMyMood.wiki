@@ -79,6 +79,14 @@
 	<td>View list of most recent moods of all users follow that has been based through one or more filters.</td>
 </tr>
 <tr>
+	<td>AttachCurrentLocation</td>
+	<td>Attach a location to the user's mood.</td>
+</tr>
+<tr>
+	<td>AdjustMapFilters</td>
+	<td>View specific information that the user desires to see on the map.</td>
+</tr>
+<tr>
 	<td>ViewMap</td>
 	<td>Displays a map of mood events of every participant you are following including yourself. </td>
 </tr>
