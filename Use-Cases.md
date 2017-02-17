@@ -851,7 +851,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No emotional state is selected (Occurs at Step 5 of Basic Flow)<br>&emsp;- System should not add a new mood entry</td>
+	<td>1. No emotional state is selected (Occurs at Step 5 of Basic Flow)<br>&emsp;- System should not add a new mood entry <br>&emsp;- System informs user that they need to enter a mood</td>
 </tr>
 <tr>
 	<td>Qualities</td>
