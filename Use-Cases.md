@@ -581,31 +581,31 @@ the filter or add mood options unless something is covering the button, like a k
 </tr>
 <tr>
 	<td>Name</td>
-	<td></td>
+	<td>FilterMoodFollow</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
-	<td></td>
+	<td>User</td>
 </tr>
 <tr>
 	<td>Goals</td>
-	<td></td>
+	<td>View list of most recent moods of everyone the user follows after applying one or more filters</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td></td>
+	<td>Request to filter moods</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td></td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User is already viewing their followed mood list</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td></td>
+	<td>1. A filtered mood history will be displayed to the user</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td></td>
+	<td>1. User requests to filter their mood history <br>2. </td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
