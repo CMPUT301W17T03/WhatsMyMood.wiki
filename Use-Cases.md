@@ -23,7 +23,7 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add/edit a mood <br>4. User requests emotional states</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add/edit a mood</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
@@ -248,7 +248,7 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td>AddMood</td>
+	<td>SetDate</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
@@ -256,15 +256,15 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>Add a new mood to users mood history.</td>
+	<td>User sets the date of a new or existing mood. </td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td> User selects to add a new mood.</td>
+	<td> Use selects to set the date</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>User must be logged into their account</td>
+	<td>1. App is open on the user's device <br>2. User is logged into their account <br>3. User selects to add/edit a mood</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
