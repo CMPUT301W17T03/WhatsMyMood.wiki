@@ -4,7 +4,7 @@
 </header>
 <body>
 <h1>Project License: </h1>
-<p> Apache License/n Version 2.0, January 2004/n http://www.apache.org/licenses/</p>
+<p> Apache License\n Version 2.0, January 2004\n http://www.apache.org/licenses/</p>
 
 <body>
 <footer>
