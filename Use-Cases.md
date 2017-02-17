@@ -739,7 +739,7 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on user's device <br>2. User is logged into their account <br>3. User applies filters to theri mood history or mood following list <br>4. User requests to view the map</td>
+	<td>1. App is open on user's device <br>2. User is logged into their account <br>3. User applies filters to their mood history or mood following list <br>4. User requests to apply filter <br>5. System refreshes map with filtered information</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
