@@ -160,19 +160,19 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>Attaches a photo to a mood</td>
+	<td>Attach a photo to a mood</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td>Requesting to add/edit a mood</td>
+	<td>Requests to add a photo to a mood that is being edited or added</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on the user's device <br>2. User is logged into account <br>3. User has added a mood and its corresponding emotional state <br>4. User has decided on a photo  and requests to attach a photo</td>
+	<td>1. App is open on the user's device <br>2. User is logged into account <br>3. User is adding or editing a mood</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>User has attached a photo to their mood</td>
+	<td>Photo is attached to a mood that the user is adding or editing</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
