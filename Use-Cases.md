@@ -87,7 +87,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There is no mood in the mood history</td>
+	<td></td>
 </tr>
 <tr>
 	<td>Qualities</td>
