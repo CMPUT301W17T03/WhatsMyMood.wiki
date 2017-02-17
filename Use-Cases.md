@@ -87,7 +87,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. User does not have connectivity (Occurring at Step 2 in Basic Flow) <br>- System will inform user that mood details could not be fetched</td>
+	<td>1. User does not have connectivity (Occurs at Step 2 in Basic Flow) <br>&emsp;- System will inform user that mood details could not be fetched</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -136,8 +136,8 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. Message is over 20 characters or over 3 words (Occurring at step 5 in Basic Flow or Alternate Flow) <br>- System prompts user to shorten the message
-<br>- System does not link the message to the edited mood (Occurring at step 6. in Basic Flow or Alternate Flow) </td>
+	<td>1. Message is over 20 characters or over 3 words (Occurs at Step 5 in Basic Flow and Alternate Flow) <br>&emsp;- System prompts user to shorten the message
+<br>&emsp;- System does not link the message to the edited mood (Occurs at Step 6 in Basic Flow and Alternate Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
