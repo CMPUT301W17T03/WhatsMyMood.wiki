@@ -280,11 +280,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. Users enters an invalid date value<br>2. User does not have existing date when editing a mood</td>
+	<td>1. Users enters an invalid date value (Occurs at Step 5 in Basic and Alternate Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to user when they add or edit a mood <br>- Set to current date when not specified by user<br>-Limits user to only enter valid dates</td>
+	<td>- Available to user when they add or edit a mood <br>- Set to current date when not specified by user<br>- Limits user to only enter valid dates</td>
 </tr>
 </table>
 <br>
@@ -316,7 +316,7 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>1. A new account will be created for the user<br>2. System informs the user of a successful creation <br>3. Username will be stored in the database</td>
+	<td>A new account will be created for the user where the system informs the user of a successful creation adn the username is stored in the database</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
@@ -328,7 +328,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No username has been selected <br>2. The username is not unique (username already exists in database)</td>
+	<td>1. No username has been selected (Occurs at Step 2 of Basic Flow)<br>2. The username is not unique - username already exists in database (Occurs at Step 3 of Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -363,7 +363,7 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>1. User is logged into the account associated with their username <br>2. System indicates user has sucessfully logged in by displaying the username, all associated information, and past actions (mood history)</td>
+	<td>User is logged into the account associated with their username and the system indicates user has successfully logged in by displaying the username, all associated information, and past actions (mood history)</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
@@ -375,7 +375,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No username has been entered <br>2. Username does not exist in the database <br>3. User can only be logged in if they have connectivity <br>- System should warn user of lack of connectivity</td>
+	<td>1. No username has been entered (Occurs at Step 1 of Basic Flow)<br>2. Username does not exist in the database (Occurs at Step 4 of Basic Flow) <br>3. User can only be logged in if they have connectivity (Occurs at Step 4 of Basic Flow)<br>&emsp;- System should warn user of lack of connectivity</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -424,11 +424,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There is no mood in the user's mood history</td>
+	<td>1. There is no mood in the user's mood history (Occurs at Step 1 of Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- User should be able to scroll to load more of their mood history</td>
+	<td>- User will scroll to load more of their mood history</td>
 </tr>
 </table>
 <br>
@@ -471,7 +471,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There are no moods in the user's mood history</td>
+	<td>1. There are no moods in the user's mood history (Occurs at Step 1 of Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There are no matches for the username searched <br>2. The user is has no connectivity</td>
+	<td>1. There are no matches for the username searched (Occurs at Step 3 of Basic Flow)<br>2. The user is has no connectivity (Occurs at Step 3 of Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -555,7 +555,7 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>1. User has responded to the follow request</td>
+	<td>User has responded to the follow request</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
@@ -567,7 +567,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. The user does not have connectivity <br>2. User has no requests</td>
+	<td>1. The user does not have connectivity (Occurs at Step 2 of Basic Flow)<br>2. User has no requests (Occurs at Step 2 Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>1. The most recent mood of all users that this user is following should be displayed</td>
+	<td>The most recent mood of all users that this user is following should be displayed</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
@@ -614,7 +614,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. User is not following anyone</td>
+	<td>1. User is not following anyone (Occurs at Step 2 of Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -649,7 +649,7 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>1. A filtered mood history will be displayed to the user</td>
+	<td>A filtered mood history will be displayed to the user</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
@@ -661,7 +661,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There are no moods in the user's mood history</td>
+	<td>1. There are no moods in the user's mood history (Occurs at Step 1 of Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -708,7 +708,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. User's device cannot find its current location</td>
+	<td>1. User's device cannot find its current location (Occurs at Step 2 of Basic and Alternate Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -802,7 +802,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There are no other participants in a 5km radius of the user's current location <br>- System will inform the user that there are no other participants within a 5km radius</td>
+	<td>1. There are no other participants in a 5km radius of the user's current location (Occurs at Step 2 of Basic Flow) <br>&emsp;- System will inform the user that there are no other participants within a 5km radius</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -851,7 +851,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No emotional state is selected <br>- System should not add a new mood entry</td>
+	<td>1. No emotional state is selected (Occurs at Step 5 of Basic Flow)<br>&emsp;- System should not add a new mood entry</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -898,7 +898,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There is no mood in the user's mood history <br>2. User does not have connectivity</td>
+	<td>1. There is no mood in the user's mood history (Occurs at Step 1 of Basic Flow) <br>2. User does not have connectivity (Occurs at Step 6 of Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -945,7 +945,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There are no moods in the mood history</td>
+	<td>1. There are no moods in the mood history (Occurs at Step 1 of Basic Flow)</td>
 </tr>
 <tr>
 	<td>Qualities</td>
