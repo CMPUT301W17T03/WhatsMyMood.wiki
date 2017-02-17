@@ -91,7 +91,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and want to view the moods of those who they are following</td>
+	<td>- Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and want to view the moods of those they are following</td>
 </tr>
 </table>
 <br>
