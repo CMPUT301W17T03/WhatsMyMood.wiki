@@ -730,7 +730,7 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>Displays a map of mood events of every participant the user is following including themselves</td>
+	<td>Displays a map of mood events of every participant you are following including yourself.</td>
 </tr>
 <tr>
 	<td>Triggers</td>
