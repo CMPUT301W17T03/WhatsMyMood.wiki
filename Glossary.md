@@ -5,7 +5,7 @@
 <tr>
 	<td>Alternate Flow</td>
 	<td>"A sequence of events that is different than the basic flow but results in the same outcome." 
-<br>*Client Needs and Software Requirements - Glossary* provided by Ken Wong - 02/17/2017</td>
+<br>_Client Needs and Software Requirements - Glossary_ provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
 	<td>App</td>
