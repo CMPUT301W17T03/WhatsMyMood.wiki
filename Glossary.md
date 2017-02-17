@@ -54,7 +54,7 @@
 </tr>
 	<td>Mood</td>
 	<td>"A state or quality of feeling at a particular time."
-<br>http://www.dictionary.com/browse/mood?s=t - 02/17/2017</td>
+<br>http://www.dictionary.com/browse/mood?s=t - 02/17/2017<br> In the context of WhatsMyMood, mood will referee to a complete entry. This will include the emotional state, the attached description, the social circumstances, and the location. </td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
