@@ -929,7 +929,7 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. User is logged into their account <br>2. User has chosen a mood to delete</td>
+	<td>1. User is logged into their account <br>2. User has navigated to their mood history <br>3. User has chosen a mood to delete</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
