@@ -3,7 +3,8 @@
 <p>WhatsMyMood repository: <a href="https://github.com/CMPUT301W17T03/WhatsMyMood/">WhatsMyMood<p>
 </header>
 <body>
-<h1> Apache License/n Version 2.0, January 2004/n http://www.apache.org/licenses/</h1>
+<h1>Project License: </h1>
+<p> Apache License/n Version 2.0, January 2004/n http://www.apache.org/licenses/</p>
 
 <body>
 <footer>
