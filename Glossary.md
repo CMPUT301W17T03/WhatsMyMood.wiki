@@ -40,7 +40,7 @@
 </tr>
 <tr>
 	<td>AttachPhoto</td>
-	<td>User has attached a photo to their mood, each photographic image to be under 65536 bytes</td>
+	<td>User has attached a photo to their mood</td>
 </tr>
 <tr>
 	<td>AddSocialSituation</td>
