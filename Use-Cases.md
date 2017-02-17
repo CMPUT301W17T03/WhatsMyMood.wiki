@@ -495,7 +495,7 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<tdUser can grant or deny another user's request to follow their moods></td>
+	<td>User can grant or deny another user’s request to follow their moods.</td>
 </tr>
 <tr>
 	<td>Triggers</td>
