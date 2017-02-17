@@ -712,7 +712,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are on their own page or browsing their timeline</td>
+	<td>- Available to the user if they are adding or editing a mood</td>
 </tr>
 </table>
 <br>
