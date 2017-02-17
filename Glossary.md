@@ -142,7 +142,7 @@
 </tr>
 <tr>
 	<td>AdjustMapFilters</td>
-	<td>change the filter applied to view specific information that the user desires to see on the map.</td>
+	<td>Change the filter applied to view specific information that the user desires to see on the map.</td>
 </tr>
 <tr>
 	<td>AttachCurrentLocation</td>
@@ -150,7 +150,7 @@
 </tr>
 <tr>
 	<td>AttachPhoto</td>
-	<td>attach a photo to the user's mood.</td>
+	<td>Attach a photo to the user's mood.</td>
 </tr>
 <tr>
 	<td>CreateAccount</td>
