@@ -174,7 +174,7 @@
 </tr>
 <tr>
 	<td>FilterMoodFollow</td>
-	<td>View list of most recent moods of all users follow that has been passed through one or more filters.</td>
+	<td>View a list of the most recent moods posted by all those who the user follows.</td>
 </tr>
 <tr>
 	<td>FilterMoodHistory</td>
