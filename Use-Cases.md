@@ -739,7 +739,7 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on user's device <br>2. User is logged into their account </td>
+	<td>1. App is open on user's device <br>2. User is logged into their account <br>3. User requests to apply a filter to the map</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
