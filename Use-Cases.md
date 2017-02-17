@@ -213,7 +213,7 @@
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td>User requests to add a social situation to their mood</td>
+	<td>Requests to add a social situation to selected mood</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
