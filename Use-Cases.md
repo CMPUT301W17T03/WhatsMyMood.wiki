@@ -700,11 +700,11 @@
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1.User requests to add a mood <br>2. User requests to attach their current location to their mood <br>3. User selects location they want to add <br>4. User confirms selection <br>5. System adds location of the mood to the corresponding mood <br>6. System confirms the successful attachment of the location</td>
+	<td>1. User requests to add a mood <br>2. User requests to attach their current location to their mood <br>3. User selects location they want to add <br>4. User confirms selection <br>5. System adds location of the mood to the corresponding mood <br>6. System confirms the successful attachment of the location</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
-	<td>1.User requests to edit a mood <br>2. User requests to attach their current location to their mood <br>3. User selects location they want to add <br>4. User confirms selection <br>5. System adds location of the mood to the corresponding mood <br>6. System confirms the successful attachment of the location</td>
+	<td>1. User requests to edit a mood <br>2. User requests to attach their current location to their mood <br>3. User selects location they want to add <br>4. User confirms selection <br>5. System adds location of the mood to the corresponding mood <br>6. System confirms the successful attachment of the location</td>
 </tr>
 <tr>
 	<td>Exceptions</td>
