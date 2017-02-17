@@ -6,7 +6,7 @@
 <h2>Project License: </h2>
 <p> &emsp;&emsp;&emsp;Apache License<br>
  &emsp;Version 2.0, January 2004<br>
-  http://www.apache.org/licenses/</p>
+  <a href="http://www.apache.org/licenses/">http://www.apache.org/licenses/</p>
 
 <body>
 <footer>
