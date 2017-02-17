@@ -31,11 +31,11 @@
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to add a mood <br>2. System displays options for emotional states that the user can select (Will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise) <br>3. User selects/enters desired emotional state <br>4. User confirms selection <br>5. System confirms the emotional state <br>6. System applies the emotional state to the mood</td>
+	<td>1. User requests to add a mood <br>2. System displays options for emotional states that the user can select (Will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise) <br>3. User selects desired emotional state <br>4. User confirms selection <br>5. System confirms the emotional state <br>6. System applies the emotional state to the mood</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
-	<td>1. User requests to edit a mood <br>2. System displays options for emotional states that the user can select (Will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise) <br>3. User selects/enters desired emotional state <br>4. User confirms selection <br>5. System confirms the emotional state <br>6. System applies the emotional state to the mood</td>
+	<td>1. User requests to edit a mood <br>2. System displays options for emotional states that the user can select (Will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise) <br>3. User selects desired emotional state <br>4. User confirms selection <br>5. System confirms the emotional state <br>6. System applies the emotional state to the mood</td>
 </tr>
 <tr>
 	<td>Exceptions</td>
