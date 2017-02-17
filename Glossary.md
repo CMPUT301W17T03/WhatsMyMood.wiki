@@ -19,7 +19,8 @@
 </tr>
 <tr>
 	<td>Connectivity</td>
-	<td></td>
+	<td>"The ability to link to and communicate with other computer systems, electronic devices, software, or the Internet."
+<br>http://www.dictionary.com/browse/connectivity - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Database</td>
@@ -32,7 +33,8 @@
 </tr>
 <tr>
 	<td>Emotional State</td>
-	<td></td>
+	<td>"A digital icon or a sequence of keyboard symbols that serves to represent a facial expression, as :) for a smiling face. Emoticons are used in a digital message or text to convey the writer’s emotions or clarify intent."
+<br>http://www.dictionary.com/browse/emoticons?s=t - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Exception</td>
