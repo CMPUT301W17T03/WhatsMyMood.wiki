@@ -63,11 +63,11 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>View details of a mood in the user's mood history</td>
+	<td>View details of a mood </td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td>Request to view a mood</td>
+	<td>Request to view details of a mood</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
@@ -75,11 +75,11 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>An existing mood in the user's mood history will be viewed with additional details</td>
+	<td>The selected mood will be viewed with additional details</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to view details of a mood <br>2. User views a mood</td>
+	<td>1. User requests to view details of a mood <br>2. System fetches the mood and displays all details on an additional screen </td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -87,11 +87,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There is no mood in the mood history <br>2. The mood has no additional details</td>
+	<td>1. There is no mood in the mood history</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and see one of their own moods</td>
+	<td>- Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and want to view the moods of those who they are following</td>
 </tr>
 </table>
 <br>
