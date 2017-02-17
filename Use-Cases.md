@@ -241,12 +241,58 @@
 </tr>
 </table>
 <br>
-
-## **Profile**
 <table>
 <tr>
 	<td>Number</td>
 	<td>6</td>
+</tr>
+<tr>
+	<td>Name</td>
+	<td>AddDate</td>
+</tr>
+<tr>
+	<td>Participating Actors</td>
+	<td>User</td>
+</tr>
+<tr>
+	<td>Goals</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Triggers</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Pre-Condition</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Post-Condition</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Basic Flow</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Alternate Flows</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Exceptions</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Qualities</td>
+	<td></td>
+</tr>
+</table>
+<br>
+## **Profile**
+<table>
+<tr>
+	<td>Number</td>
+	<td>7</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -293,7 +339,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>7</td>
+	<td>8</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -342,7 +388,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>8</td>
+	<td>9</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -389,7 +435,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>9</td>
+	<td>10</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -438,7 +484,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>10</td>
+	<td>11</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -485,7 +531,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>11</td>
+	<td>12</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -532,7 +578,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>12</td>
+	<td>13</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -579,7 +625,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>13</td>
+	<td>14</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -626,7 +672,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>14</td>
+	<td>15</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -673,7 +719,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>15</td>
+	<td>16</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -720,7 +766,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>16</td>
+	<td>17</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -769,7 +815,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>17</td>
+	<td>18</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -816,7 +862,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>18</td>
+	<td>19</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -863,7 +909,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>19</td>
+	<td>20</td>
 </tr>
 <tr>
 	<td>Name</td>
