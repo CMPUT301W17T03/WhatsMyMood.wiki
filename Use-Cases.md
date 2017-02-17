@@ -43,7 +43,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to users when adding or editing a mood
+	<td>- Available to users when adding or editing a mood <br>- Emotional states will include at least anger, confusion, disgust, fear, happiness, sadness, shame, surprise
 </td>
 </tr>
 </table>
