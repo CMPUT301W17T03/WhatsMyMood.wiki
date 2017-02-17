@@ -29,7 +29,7 @@
 <tr>
 <tr>
 	<td>Emoticons</td>
-	<td>"A digital icon or a sequence of keyboard symbols that serves to represent a facial expression, as :) for a smiling face. Emoticons are used in a digital message or text to convey the writer’s emotions or clarify intent."
+	<td>"A digital icon or a sequence of keyboard symbols that serves to represent a facial expression, as :-) for a smiling face. Emoticons are used in a digital message or text to convey the writer’s emotions or clarify intent."
 <br>http://www.dictionary.com/browse/emoticons?s=t - 02/17/2017</td>
 </tr>
 <tr>
@@ -53,7 +53,8 @@
 <br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 	<td>Mood</td>
-	<td></td>
+	<td>"A state or quality of feeling at a particular time."
+<br>http://www.dictionary.com/browse/mood?s=t - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
@@ -96,12 +97,13 @@
 </tr>
 <tr>
 	<td>User</td>
-	<td>The person which is engaging with the application.<br> "a person or thing that uses something." <br> https://www.merriam-webster.com/dictionary/user - 02/16/2017</td>
+	<td>The person which is engaging with the application.<br> "a person or thing that uses something." 
+<br> https://www.merriam-webster.com/dictionary/user - 02/16/2017</td>
 </tr>
 <tr>
 	<td>Username</td>
-	<td>
-"A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account."<br>http://www.dictionary.com/browse/username - 02/16/2017</td>
+	<td>"A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account."
+<br>http://www.dictionary.com/browse/username - 02/16/2017</td>
 </tr>
 
 </table>
