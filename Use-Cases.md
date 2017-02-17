@@ -945,7 +945,8 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. There are no moods in the mood history (Occurs at Step 1 of Basic Flow) <br>&emsp;- System informs user there are no moods available for deletion</td>
+	<td>1. User does not have connectivity (Occurs at Step 6 of Basic Flow) <br>&emsp;- System informs user they do not have connectivity <br>&emsp;- System queues the changes and applies them when connected </td>
+</tr></td>
 </tr>
 <tr>
 	<td>Qualities</td>
