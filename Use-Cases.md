@@ -136,7 +136,8 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. Message is over 20 characters or over 3 words <br>- System prompts user to shorten the message</td>
+	<td>1. Message is over 20 characters or over 3 words(Occurring at step 5 in basic flow or alternate flow) <br>- System prompts user to shorten the message
+<br>- System does not link the message to the edited mood</td>
 </tr>
 <tr>
 	<td>Qualities</td>
