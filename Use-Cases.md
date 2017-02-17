@@ -63,7 +63,7 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>View details of a mood </td>
+	<td>View all details of a mood </td>
 </tr>
 <tr>
 	<td>Triggers</td>
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to view details of a mood <br>2. System fetches the mood and displays all details on an additional screen </td>
+	<td>1. User requests to view details of a mood <br>2. System fetches the mood and displays all details of the selected mood</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -87,11 +87,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. User does not have connectivity (Occuring at Step 2 in Basic Flow) <br>- System will inform user that mood details could not be fetched</td>
+	<td>1. User does not have connectivity (Occurring at Step 2 in Basic Flow) <br>- System will inform user that mood details could not be fetched</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are on their own page (Looking at mood history) or if they're browsing their timeline and want to view the moods of those they are following</td>
+	<td>- Available to the user if they are viewing their personal mood history or if they're browsing the moods of the people they follow<br>- All information related to mood should be displayed clearly and in their entirety (e.i. no cut off text or low quality images </td>
 </tr>
 </table>
 <br>
