@@ -179,6 +179,10 @@
 	<td>Selects the desired emotional state with consistent emoticons.</td>
 </tr>
 <tr>
+	<td>SetDate</td>
+	<td>Set the date of a new or existing mood.</td>
+</tr>
+<tr>
 	<td>SetMoodMessage</td>
 	<td>Adds a message to a mood no more than 20 characters or 3 words.</td>
 </tr>
