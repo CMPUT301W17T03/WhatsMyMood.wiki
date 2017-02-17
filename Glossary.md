@@ -10,7 +10,7 @@
 <tr>
 	<td>App</td>
 	<td>"An application, typically a small, specialized program downloaded onto mobile devices."
-<br>http://www.dictionary.com/browse/app - 02/17/2017/td>
+<br>http://www.dictionary.com/browse/app - 02/17/2017</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
