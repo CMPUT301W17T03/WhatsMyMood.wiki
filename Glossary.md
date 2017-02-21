@@ -90,6 +90,11 @@
 <br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 <tr>
+	<td>Profile</td>
+	<td>"A user profile is a collection of settings and information associated with a user. It can be defined as the explicit digital representation of the identity of the user with respect to the operating environment, which could be operating systems, software applications or websites. The user profile helps in associating characteristics with a user and helps in ascertaining the interactive behavior of the user along with preferences."
+<br>https://www.techopedia.com/definition/16137/user-profile - 02/21/2017</td>
+</tr>
+<tr>
 	<td>Qualities, Use Case</td>
 	<td>"An expectation of the qualities that should be met by a use case."
 <br>Client Needs and Software Requirements Glossary provided by Ken Wong (reworded slightly) - 02/17/2017</td>
