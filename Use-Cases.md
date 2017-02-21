@@ -296,7 +296,7 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td>Create Account</td>
+	<td>CreateAccount</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
@@ -391,7 +391,7 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td>View Profile</td>
+	<td>ViewProfile</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
@@ -438,7 +438,7 @@
 </tr>
 <tr>
 	<td>Name</td>
-	<td>Edit Profile</td>
+	<td>EditProfile</td>
 </tr>
 <tr>
 	<td>Participating Actors</td>
@@ -446,23 +446,23 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>Creates a new account for the user with a unique username</td>
+	<td>Edit and add details to user's account</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td>Request to create an account</td>
+	<td>Request to edit profile information</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>App is open on user's device</td>
+	<td>1. App is open on user's device<br>2. User is logged into account </td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>A new account will be created for the user where the system informs the user of a successful creation adn the username is stored in the database</td>
+	<td>Edited profile information should be linked to username and stored in the database</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to create an account <br>2. User enters their desired unique username <br>3. System informs user of a successful account creation associated with the username provided</td>
+	<td>1. User requests to edit profile details<br>2. System displays existing information<br>3. User edits relevant information <br>4. User confirms changes <br>5. System stores changes.</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -470,11 +470,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No username has been selected (Occurs at Step 2 of Basic Flow)<br>&emsp;- System prompts user to select a username<br>2. The username is not unique - username already exists in database (Occurs at Step 3 of Basic Flow)<br>&emsp;- System informs user that the username is already taken and prompts them to select a different username</td>
+	<td></td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user when they open the app <br>- Can only be created if the user has connectivity</td>
+	<td>- Permanence of changes </td>
 </tr>
 </table>
 
@@ -482,7 +482,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>9</td>
+	<td>11</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -494,11 +494,11 @@
 </tr>
 <tr>
 	<td>Goals</td>
-	<td>View basic outline of user's own mood history</td>
+	<td>View mood history</td>
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td>Select to see mood history</td>
+	<td>Select to see user profile</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
@@ -506,7 +506,7 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>Existing moods in the user's mood history will be viewed with minimal detail</td>
+	<td>Existing moods in the user's mood history will be viewed in their totality</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
@@ -529,7 +529,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>10</td>
+	<td>12</td>
 </tr>
 <tr>
 	<td>Name</td>
