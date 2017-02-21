@@ -91,8 +91,9 @@
 </tr>
 <tr>
 	<td>Profile</td>
-	<td>"A user profile is a collection of settings and information associated with a user. It can be defined as the explicit digital representation of the identity of the user with respect to the operating environment, which could be operating systems, software applications or websites. The user profile helps in associating characteristics with a user and helps in ascertaining the interactive behavior of the user along with preferences."
-<br>https://www.techopedia.com/definition/16137/user-profile - 02/21/2017</td>
+	<td>"A user profile is a collection of settings and information associated with a user."
+<br>https://www.techopedia.com/definition/16137/user-profile - 02/21/2017
+<br><br>In the context of WhatsMyMood, a profile would contain the mood history and information related to the username such as a nickname or a profile picture.</td>
 </tr>
 <tr>
 	<td>Qualities, Use Case</td>
