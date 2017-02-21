@@ -316,7 +316,7 @@
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>A new account will be created for the user where the system informs the user of a successful creation adn the username is stored in the database</td>
+	<td>A new account will be created for the user where the system informs the user of a successful creation and the username is stored in the database</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
@@ -383,6 +383,100 @@
 </tr>
 </table>
 <br>
+
+<table>
+<tr>
+	<td>Number</td>
+	<td>9</td>
+</tr>
+<tr>
+	<td>Name</td>
+	<td>View Profile</td>
+</tr>
+<tr>
+	<td>Participating Actors</td>
+	<td>User</td>
+</tr>
+<tr>
+	<td>Goals</td>
+	<td>View details associated to user's account</td>
+</tr>
+<tr>
+	<td>Triggers</td>
+	<td>Request to view account details</td>
+</tr>
+<tr>
+	<td>Pre-Condition</td>
+	<td>1. App is open on user's device<br>2. User is logged into account </td>
+</tr>
+<tr>
+	<td>Post-Condition</td>
+	<td>All users related information will be displayed for the user, this includes the users name, profile picture,and mood history.</td>
+</tr>
+<tr>
+	<td>Basic Flow</td>
+	<td>1. User requests to view profile information. <br>2. System displays profile information <br>3. Systems displays users mood history</td>
+</tr>
+<tr>
+	<td>Alternate Flows</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Exceptions</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Qualities</td>
+	<td></td>
+</tr>
+</table>
+
+<table>
+<tr>
+	<td>Number</td>
+	<td>10</td>
+</tr>
+<tr>
+	<td>Name</td>
+	<td>Edit Profile</td>
+</tr>
+<tr>
+	<td>Participating Actors</td>
+	<td>User</td>
+</tr>
+<tr>
+	<td>Goals</td>
+	<td>Creates a new account for the user with a unique username</td>
+</tr>
+<tr>
+	<td>Triggers</td>
+	<td>Request to create an account</td>
+</tr>
+<tr>
+	<td>Pre-Condition</td>
+	<td>App is open on user's device</td>
+</tr>
+<tr>
+	<td>Post-Condition</td>
+	<td>A new account will be created for the user where the system informs the user of a successful creation adn the username is stored in the database</td>
+</tr>
+<tr>
+	<td>Basic Flow</td>
+	<td>1. User requests to create an account <br>2. User enters their desired unique username <br>3. System informs user of a successful account creation associated with the username provided</td>
+</tr>
+<tr>
+	<td>Alternate Flows</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Exceptions</td>
+	<td>1. No username has been selected (Occurs at Step 2 of Basic Flow)<br>&emsp;- System prompts user to select a username<br>2. The username is not unique - username already exists in database (Occurs at Step 3 of Basic Flow)<br>&emsp;- System informs user that the username is already taken and prompts them to select a different username</td>
+</tr>
+<tr>
+	<td>Qualities</td>
+	<td>- Available to the user when they open the app <br>- Can only be created if the user has connectivity</td>
+</tr>
+</table>
 
 ## **Mood History**
 <table>
