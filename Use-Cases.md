@@ -470,7 +470,7 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. User does not have connectivity(Occurs at step 5)<br>&emsp;- System warns use about lack of connectivity and stores changes locally</td>
 </tr>
 <tr>
 	<td>Qualities</td>
