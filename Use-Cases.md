@@ -423,11 +423,11 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td></td>
+	<td>1. User is already viewing profile</td>
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td></td>
+	<td>Available to user at all times </td>
 </tr>
 </table>
 
@@ -454,7 +454,7 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on user's device<br>2. User is logged into account </td>
+	<td>1. App is open on user's device<br>2. User is logged into account<br>3. User is currently viewing profile. </td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
@@ -578,7 +578,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>11</td>
+	<td>13</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -625,7 +625,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>12</td>
+	<td>14</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -672,7 +672,7 @@
 <table>
 <tr>
 	<td>Number</td>
-	<td>13</td>
+	<td>15</td>
 </tr>
 <tr>
 	<td>Name</td>
@@ -833,7 +833,7 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on user's device <br>2. User is logged into their account <br>3. User requests to apply a filter to the map</td>
+	<td>1. App is open on user's device <br>2. User is logged into their account</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
