@@ -260,7 +260,7 @@
 </tr>
 <tr>
 	<td>Triggers</td>
-	<td> Use selects to set the date</td>
+	<td> User selects to set the date</td>
 </tr>
 <tr>
 	<td>Pre-Condition</td>
@@ -312,15 +312,18 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>App is open on user's device</td>
+	<td>1. App is open on user's device</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
-	<td>A new account will be created for the user where the system informs the user of a successful creation and the username is stored in the database</td>
+	<td>A new account will be created for the user where the system informs the user of a successful creation and the username and associated password is stored in the database</td>
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to create an account <br>2. User enters their desired unique username <br>3. System informs user of a successful account creation associated with the username provided</td>
+	<td>1. User requests to create an account 
+<br>2. User enters their desired unique username 
+<br>3. User enters their desired password
+<br>3. System informs user of a successful account creation associated with the username and password provided</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -328,7 +331,9 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No username has been selected (Occurs at Step 2 of Basic Flow)<br>&emsp;- System prompts user to select a username<br>2. The username is not unique - username already exists in database (Occurs at Step 3 of Basic Flow)<br>&emsp;- System informs user that the username is already taken and prompts them to select a different username</td>
+	<td>1. No username has been entered (Occurs at Step 2 of Basic Flow)<br>&emsp;- System prompts user to enter a username
+<br>2. The username is not unique - username already exists in database (Occurs at Step 3 of Basic Flow)<br>&emsp;- System informs user that the username is already taken and prompts them to select a different username
+<br>3. No password has been entered (Occurs at Step 3 of Basic Flow) <br>&emsp;- System prompts the user to enter a password</td>
 </tr>
 <tr>
 	<td>Qualities</td>
@@ -359,7 +364,9 @@
 </tr>
 <tr>
 	<td>Pre-Condition</td>
-	<td>1. App is open on the user's device <br>2. User has entered their username into the proper fields</td>
+	<td>1. App is open on the user's device 
+<br>2. User has entered their username into the proper field
+<br>3. User has entered their password into the proper field</td>
 </tr>
 <tr>
 	<td>Post-Condition</td>
@@ -367,7 +374,12 @@
 </tr>
 <tr>
 	<td>Basic Flow</td>
-	<td>1. User requests to login to their account <br>2. System prompts user for a username <br>3. User enters username <br>4. System checks database for username <br>5. User is logged into their account, if it exists <br>6. System shows correct information related to user account</td>
+	<td>1. User requests to login to their account 
+<br>2. System prompts user for a username and password
+<br>3. User enters username and password
+<br>4. System checks database for username and associated password
+<br>5. User is logged into their account, if it exists and the password is correct 
+<br>6. System shows correct information related to user account</td>
 </tr>
 <tr>
 	<td>Alternate Flows</td>
@@ -375,7 +387,10 @@
 </tr>
 <tr>
 	<td>Exceptions</td>
-	<td>1. No username has been entered (Occurs at Step 1 of Basic Flow)<br>&emsp;- System prompts user to enter a username<br>2. Username does not exist in the database (Occurs at Step 4 of Basic Flow) <br>&emsp;- System informs user the username does not exist in the database<br>3. User can only be logged in if they have connectivity (Occurs at Step 4 of Basic Flow)<br>&emsp;- System should warn user of lack of connectivity</td>
+	<td>1. No username has been entered (Occurs at Step 1 of Basic Flow)<br>&emsp;- System prompts user to enter a username
+<br>2. Username does not exist in the database (Occurs at Step 4 of Basic Flow) <br>&emsp;- System informs user the username does not exist in the database
+<br>3. Username exists but password is incorrect (Occurs at Step 4 of Basic Flow) <br>&emsp;- System informs the user that the password is incorrect
+<br>4. User can only be logged in if they have connectivity (Occurs at Step 4 of Basic Flow)<br>&emsp;- System should warn user of lack of connectivity</td>
 </tr>
 <tr>
 	<td>Qualities</td>
