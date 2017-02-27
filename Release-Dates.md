@@ -84,6 +84,11 @@
 </tr>
 
 <tr>
+<td>Project Part 4 Due</td>
+<td>Mar 13 2017</td>
+</tr>
+
+<tr>
 <td>14. AttachCurrentLocation</td>
 <td>Mar 17 2017</td>
 </tr>
@@ -98,6 +103,10 @@
 <td>Mar 17 2017</td>
 </tr>
 
+<tr>
+<td>Project Part 5 Due</td>
+<td>Apr 3 2017</td>
+</tr>
 
 
 </table>
