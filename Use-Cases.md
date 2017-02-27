@@ -91,7 +91,7 @@
 </tr>
 <tr>
 	<td>Qualities</td>
-	<td>- Available to the user if they are viewing their personal mood history or if they're browsing the moods of the people they follow<br>- All information related to mood should be displayed clearly and in their entirety (e.i. no cut off text or low quality images) </td>
+	<td>- Available to the user if they are viewing their personal mood history or if they're browsing the moods of the people they follow<br>- All information related to mood should be displayed clearly and in their entirety (i.e. No cut off text or low quality images) </td>
 </tr>
 </table>
 <br>
