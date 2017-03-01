@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W17T03/WhatsMyMood/blob/master/doc/Mockup.png)
