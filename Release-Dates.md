@@ -4,12 +4,12 @@
 	</tr>
 <tr>
 <td>6. Create Account</td>
-<td>Feb 24 2017</td>
+<td>Mar 5 2017</td>
 </tr>
 
 <tr>
 <td>7. Login</td>
-<td>Feb 24 2017</td>
+<td>Mar 5 2017</td>
 </tr>
 
 
