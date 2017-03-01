@@ -219,3 +219,9 @@
 	<td>View details of a mood.</td>
 </tr>
 </table>
+
+## **Competitors**
+Facebook - https://play.google.com/store/apps/details?id=com.facebook.katana&hl=en
+Twitter - https://play.google.com/store/apps/details?id=com.twitter.android&hl=en
+Moodtrack Diary - https://play.google.com/store/apps/details?id=com.moodtrak.diary&hl=en
+Diary Mood Tracker - https://play.google.com/store/apps/details?id=net.daylio&hl=en
