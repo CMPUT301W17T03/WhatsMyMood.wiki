@@ -55,17 +55,17 @@
 
 <tr>
 <td>8. DisplayMoodHistory</td>
-<td>Mar 7 2017</td>
+<td>Mar 10 2017</td>
 </tr>
 
 <tr>
 <td>11. GrantFollow</td>
-<td>Mar 7 2017</td>
+<td>Mar 10 2017</td>
 </tr>
 
 <tr>
 <td>12. DisplayMoodFollowed</td>
-<td>Mar 7 2017</td>
+<td>Mar 10 2017</td>
 </tr>
 
 <tr>
