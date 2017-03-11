@@ -1,4 +1,4 @@
-## 3rd Party Code
+## Third Party Code
 
 JEST is used to integrate our application with ElasticSearch.
 
