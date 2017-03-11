@@ -15,5 +15,5 @@ Version 2.0, January 2004<br>
 <p>Eddy Tang: <a href="https://github.com/EJTang">EJTang</p>
 <p>Malcolm Fischer: <a href="https://github.com/mtfische">mtfische</p>
 <p>Nathan Nguyen: <a href="https://github.com/nnguyen01">nnguyen01</p>
-<p>Yiji Zhao: <a href="https://github.com/Cirieneve">Cirieneve</p>
+<p>YiJi Zhao: <a href="https://github.com/Cirieneve">Cirieneve</p>
 </footer>
