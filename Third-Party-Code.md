@@ -1,6 +1,7 @@
 ## Third Party Code
 
 JEST is used to integrate our application with ElasticSearch.
+We also use Google Play Services SDK.
 
 ***
 
