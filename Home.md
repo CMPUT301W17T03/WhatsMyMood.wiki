@@ -1,6 +1,7 @@
 <header>
 <h1>The Home of Meany Inc</h1>
-<p>WhatsMyMood repository: <a href="https://github.com/CMPUT301W17T03/WhatsMyMood/">WhatsMyMood<p>
+<p>WhatsMyMood repository: <a href="https://github.com/CMPUT301W17T03/WhatsMyMood/">WhatsMyMood</p>
+<p>WhatsMyMood promotional Video: <a href="https://www.youtube.com/watch?v=vRRLAq4GAR4">Click Here</p>
 </header>
 <body>
 <h2>Project License: </h2>
